@@ -6,8 +6,8 @@ Moved from Hostinger on 2026-12-09. It was already plain HTML/CSS/JS, so `docs/`
 Hostinger `public_html` as-is (minus `README.md`, which is now this repo's root README).
 Local backup: `../hostinger-backups/collab-force.com.zip` (not in git).
 
-- The contact form (`contact.html`, handled in `script.js`) does not send anything anywhere — it
-  only shows a message and resets. Same as on Hostinger. Wiring it up needs a form service.
+- The contact form (`contact.html`) has never sent anything — on Hostinger either (the site was
+  only static files, no server code or form service). See the open questions below for details.
 - The WhatsApp link on `contact.html` (`wa.me/919876543210`) looks like a placeholder number.
 
 ## Domain and DNS
@@ -25,8 +25,11 @@ Footer Blockchain/Cloud/FinTech links pointed at missing sections (repointed); l
 
 - **Email addresses don't work.** The site lists info@, hello@, sales@, support@, help@ and
   business@collab-force.com, but the domain has **no MX records**, so mail to them bounces.
-- **The contact form pretends to send.** `script.js` shows a success message and resets; nothing
-  is delivered anywhere.
+- **The contact form has never worked.** `script.js` attaches its handler to `.contact-form form`,
+  but the form is `<form class="enhanced-contact-form" id="contactForm">`, so the handler never runs.
+  The browser then submits by GET to `contact.html` itself: the page reloads, the form clears, and
+  every field (name, email, phone, message…) lands in the URL. Nothing is delivered. Fixing it
+  needs a form service (e.g. Formspree) plus correcting that selector.
 - Placeholders: WhatsApp `wa.me/919876543210`, address "123 Tech Park, Andheri West, Mumbai",
   Skype `collabforce.tech`, social icons linking to `#`.
 - Marketing claims ("Founded in 2009", "500+ projects", client logos such as Bloomberg, Medtronic,

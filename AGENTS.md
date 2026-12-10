@@ -29,11 +29,11 @@ Footer Blockchain/Cloud/FinTech links pointed at missing sections (repointed); l
   is delivered anywhere.
 - Placeholders: WhatsApp `wa.me/919876543210`, address "123 Tech Park, Andheri West, Mumbai",
   Skype `collabforce.tech`, social icons linking to `#`.
-- Claims to verify: "Founded in 2009", "500+ projects", "15+ years", "Trusted by 500+ companies",
-  and client logos/names such as Bloomberg, Medtronic, Coinbase (domain registered 2026-05-21).
+- Marketing claims ("Founded in 2009", "500+ projects", client logos such as Bloomberg, Medtronic,
+  Coinbase) are the owners' to judge. The company predates its 2026 domain; some template
+  exaggeration is expected. Not ours to edit.
 
-## Hostinger
+## Ownership
 
-Subscription cancelled 2026-12-09; the plan stays active until **2027-05-20**, then ends. Nothing
-depends on it (DNS points to GitHub). The only copy of the old files after that date is the
-local backup in `../hostinger-backups/` (not in git).
+CollabForce is run by Bari and a business partner in India. Fred hosts the site but does not work
+on its content (2026-12-09). Content changes come from them; keep technical fixes minimal.

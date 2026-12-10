@@ -31,3 +31,9 @@ Footer Blockchain/Cloud/FinTech links pointed at missing sections (repointed); l
   Skype `collabforce.tech`, social icons linking to `#`.
 - Claims to verify: "Founded in 2009", "500+ projects", "15+ years", "Trusted by 500+ companies",
   and client logos/names such as Bloomberg, Medtronic, Coinbase (domain registered 2026-05-21).
+
+## Hostinger
+
+Subscription cancelled 2026-12-09; the plan stays active until **2027-05-20**, then ends. Nothing
+depends on it (DNS points to GitHub). The only copy of the old files after that date is the
+local backup in `../hostinger-backups/` (not in git).

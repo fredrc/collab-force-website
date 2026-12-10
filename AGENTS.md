@@ -14,6 +14,5 @@ Local backup: `../hostinger-backups/collab-force.com.zip` (not in git).
 
 - collab-force.com is registered at **GoDaddy in Bari's account** (not Fred's), DNS `ns21/ns22.domaincontrol.com`.
   Created 2026-05-21, expires 2029-05-21. No MX records (no email on this domain).
-- GitHub side is done (`docs/CNAME`, custom domain set 2026-12-09). **DNS not switched yet** — Bari must, in
-  GoDaddy: delete `@ A 46.202.196.124`, add `@ A` 185.199.108–111.153, set `www CNAME fredrc.github.io`.
-  Until then the site is still served by Hostinger, so keep that hosting plan.
+- Switched to GitHub Pages 2026-12-09: `@` → `A` 185.199.108–111.153, `www` → `CNAME fredrc.github.io`,
+  `docs/CNAME` holds the domain, HTTPS enforced. The Hostinger copy is no longer served.
